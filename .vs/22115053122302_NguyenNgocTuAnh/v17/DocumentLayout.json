@@ -1,0 +1,290 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\124\\124LTWNC01\\Gi\u1EEFa k\u1EF3\\mvc_banhang\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9AE0F8DF-C4FD-450E-8886-B54B6685DBCB}|mvc_banhang\\22115053122302_NguyenNgocTuAnh.csproj|D:\\124\\124LTWNC01\\Gi\u1EEFa k\u1EF3\\mvc_banhang\\mvc_banhang\\views\\trangchu\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9AE0F8DF-C4FD-450E-8886-B54B6685DBCB}|mvc_banhang\\22115053122302_NguyenNgocTuAnh.csproj|solutionrelative:mvc_banhang\\views\\trangchu\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:1:0:{9AE0F8DF-C4FD-450E-8886-B54B6685DBCB}|mvc_banhang\\22115053122302_NguyenNgocTuAnh.csproj|D:\\124\\124LTWNC01\\Gi\u1EEFa k\u1EF3\\mvc_banhang\\mvc_banhang\\Controllers\\TrangChuController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:1:0:{9AE0F8DF-C4FD-450E-8886-B54B6685DBCB}|mvc_banhang\\22115053122302_NguyenNgocTuAnh.csproj|solutionrelative:mvc_banhang\\Controllers\\TrangChuController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9AE0F8DF-C4FD-450E-8886-B54B6685DBCB}|mvc_banhang\\22115053122302_NguyenNgocTuAnh.csproj|d:\\124\\124ltwnc01\\gi\u1EEFa k\u1EF3\\mvc_banhang\\mvc_banhang\\views\\trangchu\\pagechitietmon.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9AE0F8DF-C4FD-450E-8886-B54B6685DBCB}|mvc_banhang\\22115053122302_NguyenNgocTuAnh.csproj|solutionrelative:mvc_banhang\\views\\trangchu\\pagechitietmon.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9AE0F8DF-C4FD-450E-8886-B54B6685DBCB}|mvc_banhang\\22115053122302_NguyenNgocTuAnh.csproj|D:\\124\\124LTWNC01\\Gi\u1EEFa k\u1EF3\\mvc_banhang\\mvc_banhang\\views\\trangchu\\pagedanhsachmon.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9AE0F8DF-C4FD-450E-8886-B54B6685DBCB}|mvc_banhang\\22115053122302_NguyenNgocTuAnh.csproj|solutionrelative:mvc_banhang\\views\\trangchu\\pagedanhsachmon.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:1:0:{9AE0F8DF-C4FD-450E-8886-B54B6685DBCB}|mvc_banhang\\22115053122302_NguyenNgocTuAnh.csproj|D:\\124\\124LTWNC01\\Gi\u1EEFa k\u1EF3\\mvc_banhang\\mvc_banhang\\Controllers\\HomeController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:1:0:{9AE0F8DF-C4FD-450E-8886-B54B6685DBCB}|mvc_banhang\\22115053122302_NguyenNgocTuAnh.csproj|solutionrelative:mvc_banhang\\Controllers\\HomeController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9AE0F8DF-C4FD-450E-8886-B54B6685DBCB}|mvc_banhang\\22115053122302_NguyenNgocTuAnh.csproj|D:\\124\\124LTWNC01\\Gi\u1EEFa k\u1EF3\\mvc_banhang\\mvc_banhang\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9AE0F8DF-C4FD-450E-8886-B54B6685DBCB}|mvc_banhang\\22115053122302_NguyenNgocTuAnh.csproj|solutionrelative:mvc_banhang\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9AE0F8DF-C4FD-450E-8886-B54B6685DBCB}|mvc_banhang\\22115053122302_NguyenNgocTuAnh.csproj|D:\\124\\124LTWNC01\\Gi\u1EEFa k\u1EF3\\mvc_banhang\\mvc_banhang\\App_Start\\RouteConfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9AE0F8DF-C4FD-450E-8886-B54B6685DBCB}|mvc_banhang\\22115053122302_NguyenNgocTuAnh.csproj|solutionrelative:mvc_banhang\\App_Start\\RouteConfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9AE0F8DF-C4FD-450E-8886-B54B6685DBCB}|mvc_banhang\\22115053122302_NguyenNgocTuAnh.csproj|D:\\124\\124LTWNC01\\Gi\u1EEFa k\u1EF3\\mvc_banhang\\mvc_banhang\\views\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{9AE0F8DF-C4FD-450E-8886-B54B6685DBCB}|mvc_banhang\\22115053122302_NguyenNgocTuAnh.csproj|solutionrelative:mvc_banhang\\views\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9AE0F8DF-C4FD-450E-8886-B54B6685DBCB}|mvc_banhang\\22115053122302_NguyenNgocTuAnh.csproj|D:\\124\\124LTWNC01\\Gi\u1EEFa k\u1EF3\\mvc_banhang\\mvc_banhang\\Views\\Shared\\_Layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9AE0F8DF-C4FD-450E-8886-B54B6685DBCB}|mvc_banhang\\22115053122302_NguyenNgocTuAnh.csproj|solutionrelative:mvc_banhang\\Views\\Shared\\_Layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9AE0F8DF-C4FD-450E-8886-B54B6685DBCB}|mvc_banhang\\22115053122302_NguyenNgocTuAnh.csproj|D:\\124\\124LTWNC01\\Gi\u1EEFa k\u1EF3\\mvc_banhang\\mvc_banhang\\Views\\Shared\\Error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9AE0F8DF-C4FD-450E-8886-B54B6685DBCB}|mvc_banhang\\22115053122302_NguyenNgocTuAnh.csproj|solutionrelative:mvc_banhang\\Views\\Shared\\Error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9AE0F8DF-C4FD-450E-8886-B54B6685DBCB}|mvc_banhang\\22115053122302_NguyenNgocTuAnh.csproj|D:\\124\\124LTWNC01\\Gi\u1EEFa k\u1EF3\\mvc_banhang\\mvc_banhang\\views\\home\\about.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9AE0F8DF-C4FD-450E-8886-B54B6685DBCB}|mvc_banhang\\22115053122302_NguyenNgocTuAnh.csproj|solutionrelative:mvc_banhang\\views\\home\\about.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9AE0F8DF-C4FD-450E-8886-B54B6685DBCB}|mvc_banhang\\22115053122302_NguyenNgocTuAnh.csproj|D:\\124\\124LTWNC01\\Gi\u1EEFa k\u1EF3\\mvc_banhang\\mvc_banhang\\global.asax.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9AE0F8DF-C4FD-450E-8886-B54B6685DBCB}|mvc_banhang\\22115053122302_NguyenNgocTuAnh.csproj|solutionrelative:mvc_banhang\\global.asax.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9AE0F8DF-C4FD-450E-8886-B54B6685DBCB}|mvc_banhang\\22115053122302_NguyenNgocTuAnh.csproj|D:\\124\\124LTWNC01\\Gi\u1EEFa k\u1EF3\\mvc_banhang\\mvc_banhang\\packages.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{9AE0F8DF-C4FD-450E-8886-B54B6685DBCB}|mvc_banhang\\22115053122302_NguyenNgocTuAnh.csproj|solutionrelative:mvc_banhang\\packages.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:2:0:{9AE0F8DF-C4FD-450E-8886-B54B6685DBCB}|mvc_banhang\\22115053122302_NguyenNgocTuAnh.csproj|D:\\124\\124LTWNC01\\Gi\u1EEFa k\u1EF3\\mvc_banhang\\mvc_banhang\\Controllers\\HomeController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:2:0:{9AE0F8DF-C4FD-450E-8886-B54B6685DBCB}|mvc_banhang\\22115053122302_NguyenNgocTuAnh.csproj|solutionrelative:mvc_banhang\\Controllers\\HomeController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:2:0:{9AE0F8DF-C4FD-450E-8886-B54B6685DBCB}|mvc_banhang\\22115053122302_NguyenNgocTuAnh.csproj|D:\\124\\124LTWNC01\\Gi\u1EEFa k\u1EF3\\mvc_banhang\\mvc_banhang\\Controllers\\TrangChuController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:2:0:{9AE0F8DF-C4FD-450E-8886-B54B6685DBCB}|mvc_banhang\\22115053122302_NguyenNgocTuAnh.csproj|solutionrelative:mvc_banhang\\Controllers\\TrangChuController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9AE0F8DF-C4FD-450E-8886-B54B6685DBCB}|mvc_banhang\\22115053122302_NguyenNgocTuAnh.csproj|D:\\124\\124LTWNC01\\Gi\u1EEFa k\u1EF3\\mvc_banhang\\mvc_banhang\\Models\\dbQUANLYNHAHANG.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|",
+      "RelativeMoniker": "D:0:0:{9AE0F8DF-C4FD-450E-8886-B54B6685DBCB}|mvc_banhang\\22115053122302_NguyenNgocTuAnh.csproj|solutionrelative:mvc_banhang\\Models\\dbQUANLYNHAHANG.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{7cc9e714-2774-4fc6-8631-a07eee703286}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "pageDanhSachMon.cshtml",
+              "DocumentMoniker": "D:\\124\\124LTWNC01\\Gi\u1EEFa k\u1EF3\\mvc_banhang\\mvc_banhang\\Views\\TrangChu\\pageDanhSachMon.cshtml",
+              "RelativeDocumentMoniker": "mvc_banhang\\Views\\TrangChu\\pageDanhSachMon.cshtml",
+              "ToolTip": "D:\\124\\124LTWNC01\\Gi\u1EEFa k\u1EF3\\mvc_banhang\\mvc_banhang\\Views\\TrangChu\\pageDanhSachMon.cshtml",
+              "RelativeToolTip": "mvc_banhang\\Views\\TrangChu\\pageDanhSachMon.cshtml",
+              "ViewState": "AgIAAHIAAAAAAAAAAAAAAHoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-11-04T07:11:41.443Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "pageChiTietMon.cshtml",
+              "DocumentMoniker": "D:\\124\\124LTWNC01\\Gi\u1EEFa k\u1EF3\\mvc_banhang\\mvc_banhang\\Views\\TrangChu\\pageChiTietMon.cshtml",
+              "RelativeDocumentMoniker": "mvc_banhang\\Views\\TrangChu\\pageChiTietMon.cshtml",
+              "ToolTip": "D:\\124\\124LTWNC01\\Gi\u1EEFa k\u1EF3\\mvc_banhang\\mvc_banhang\\Views\\TrangChu\\pageChiTietMon.cshtml",
+              "RelativeToolTip": "mvc_banhang\\Views\\TrangChu\\pageChiTietMon.cshtml",
+              "ViewState": "AgIAAKcAAAAAAAAAAAAAAG4AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-11-03T10:16:15.211Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TrangChuController.cs",
+              "DocumentMoniker": "D:\\124\\124LTWNC01\\Gi\u1EEFa k\u1EF3\\mvc_banhang\\mvc_banhang\\Controllers\\TrangChuController.cs",
+              "RelativeDocumentMoniker": "mvc_banhang\\Controllers\\TrangChuController.cs",
+              "ToolTip": "D:\\124\\124LTWNC01\\Gi\u1EEFa k\u1EF3\\mvc_banhang\\mvc_banhang\\Controllers\\TrangChuController.cs",
+              "RelativeToolTip": "mvc_banhang\\Controllers\\TrangChuController.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAgwBkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-04T07:10:12.65Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\124\\124LTWNC01\\Gi\u1EEFa k\u1EF3\\mvc_banhang\\mvc_banhang\\Views\\TrangChu\\Index.cshtml",
+              "RelativeDocumentMoniker": "mvc_banhang\\Views\\TrangChu\\Index.cshtml",
+              "ToolTip": "D:\\124\\124LTWNC01\\Gi\u1EEFa k\u1EF3\\mvc_banhang\\mvc_banhang\\Views\\TrangChu\\Index.cshtml",
+              "RelativeToolTip": "mvc_banhang\\Views\\TrangChu\\Index.cshtml",
+              "ViewState": "AgIAAE4AAAAAAAAAAAAAAFAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-11-04T07:32:33.613Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "D:\\124\\124LTWNC01\\Gi\u1EEFa k\u1EF3\\mvc_banhang\\mvc_banhang\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "mvc_banhang\\Controllers\\HomeController.cs",
+              "ToolTip": "D:\\124\\124LTWNC01\\Gi\u1EEFa k\u1EF3\\mvc_banhang\\mvc_banhang\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "mvc_banhang\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA8AAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-04T07:10:12.66Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{6d52cee1-a15c-42fd-8d30-faacc8d1dd02}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "D:\\124\\124LTWNC01\\Gi\u1EEFa k\u1EF3\\mvc_banhang\\mvc_banhang\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "mvc_banhang\\Views\\_ViewStart.cshtml",
+              "ToolTip": "D:\\124\\124LTWNC01\\Gi\u1EEFa k\u1EF3\\mvc_banhang\\mvc_banhang\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "mvc_banhang\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-12-01T04:43:17.709Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "RouteConfig.cs",
+              "DocumentMoniker": "D:\\124\\124LTWNC01\\Gi\u1EEFa k\u1EF3\\mvc_banhang\\mvc_banhang\\App_Start\\RouteConfig.cs",
+              "RelativeDocumentMoniker": "mvc_banhang\\App_Start\\RouteConfig.cs",
+              "ToolTip": "D:\\124\\124LTWNC01\\Gi\u1EEFa k\u1EF3\\mvc_banhang\\mvc_banhang\\App_Start\\RouteConfig.cs",
+              "RelativeToolTip": "mvc_banhang\\App_Start\\RouteConfig.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-04T07:16:06.097Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Web.config",
+              "DocumentMoniker": "D:\\124\\124LTWNC01\\Gi\u1EEFa k\u1EF3\\mvc_banhang\\mvc_banhang\\Views\\Web.config",
+              "RelativeDocumentMoniker": "mvc_banhang\\Views\\Web.config",
+              "ToolTip": "D:\\124\\124LTWNC01\\Gi\u1EEFa k\u1EF3\\mvc_banhang\\mvc_banhang\\Views\\Web.config",
+              "RelativeToolTip": "mvc_banhang\\Views\\Web.config",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAABIAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2024-12-01T05:03:12.141Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\124\\124LTWNC01\\Gi\u1EEFa k\u1EF3\\mvc_banhang\\mvc_banhang\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "mvc_banhang\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\124\\124LTWNC01\\Gi\u1EEFa k\u1EF3\\mvc_banhang\\mvc_banhang\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "mvc_banhang\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAB4AAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-11-04T07:11:31.225Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Error.cshtml",
+              "DocumentMoniker": "D:\\124\\124LTWNC01\\Gi\u1EEFa k\u1EF3\\mvc_banhang\\mvc_banhang\\Views\\Shared\\Error.cshtml",
+              "RelativeDocumentMoniker": "mvc_banhang\\Views\\Shared\\Error.cshtml",
+              "ToolTip": "D:\\124\\124LTWNC01\\Gi\u1EEFa k\u1EF3\\mvc_banhang\\mvc_banhang\\Views\\Shared\\Error.cshtml",
+              "RelativeToolTip": "mvc_banhang\\Views\\Shared\\Error.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-11-04T07:50:36.425Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "About.cshtml",
+              "DocumentMoniker": "D:\\124\\124LTWNC01\\Gi\u1EEFa k\u1EF3\\mvc_banhang\\mvc_banhang\\Views\\Home\\About.cshtml",
+              "RelativeDocumentMoniker": "mvc_banhang\\Views\\Home\\About.cshtml",
+              "ToolTip": "D:\\124\\124LTWNC01\\Gi\u1EEFa k\u1EF3\\mvc_banhang\\mvc_banhang\\Views\\Home\\About.cshtml",
+              "RelativeToolTip": "mvc_banhang\\Views\\Home\\About.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-12-01T06:12:20.241Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "packages.config",
+              "DocumentMoniker": "D:\\124\\124LTWNC01\\Gi\u1EEFa k\u1EF3\\mvc_banhang\\mvc_banhang\\packages.config",
+              "RelativeDocumentMoniker": "mvc_banhang\\packages.config",
+              "ToolTip": "D:\\124\\124LTWNC01\\Gi\u1EEFa k\u1EF3\\mvc_banhang\\mvc_banhang\\packages.config",
+              "RelativeToolTip": "mvc_banhang\\packages.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2024-12-01T04:58:05.111Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Global.asax.cs",
+              "DocumentMoniker": "D:\\124\\124LTWNC01\\Gi\u1EEFa k\u1EF3\\mvc_banhang\\mvc_banhang\\Global.asax.cs",
+              "RelativeDocumentMoniker": "mvc_banhang\\Global.asax.cs",
+              "ToolTip": "D:\\124\\124LTWNC01\\Gi\u1EEFa k\u1EF3\\mvc_banhang\\mvc_banhang\\Global.asax.cs",
+              "RelativeToolTip": "mvc_banhang\\Global.asax.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-01T04:58:07.93Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "D:\\124\\124LTWNC01\\Gi\u1EEFa k\u1EF3\\mvc_banhang\\mvc_banhang\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "mvc_banhang\\Controllers\\HomeController.cs",
+              "ToolTip": "D:\\124\\124LTWNC01\\Gi\u1EEFa k\u1EF3\\mvc_banhang\\mvc_banhang\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "mvc_banhang\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-02T13:41:33.686Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "TrangChuController.cs",
+              "DocumentMoniker": "D:\\124\\124LTWNC01\\Gi\u1EEFa k\u1EF3\\mvc_banhang\\mvc_banhang\\Controllers\\TrangChuController.cs",
+              "RelativeDocumentMoniker": "mvc_banhang\\Controllers\\TrangChuController.cs",
+              "ToolTip": "D:\\124\\124LTWNC01\\Gi\u1EEFa k\u1EF3\\mvc_banhang\\mvc_banhang\\Controllers\\TrangChuController.cs",
+              "RelativeToolTip": "mvc_banhang\\Controllers\\TrangChuController.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwBYAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-02T13:55:21.321Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "dbQUANLYNHAHANG.edmx",
+              "DocumentMoniker": "D:\\124\\124LTWNC01\\Gi\u1EEFa k\u1EF3\\mvc_banhang\\mvc_banhang\\Models\\dbQUANLYNHAHANG.edmx",
+              "RelativeDocumentMoniker": "mvc_banhang\\Models\\dbQUANLYNHAHANG.edmx",
+              "ToolTip": "D:\\124\\124LTWNC01\\Gi\u1EEFa k\u1EF3\\mvc_banhang\\mvc_banhang\\Models\\dbQUANLYNHAHANG.edmx",
+              "RelativeToolTip": "mvc_banhang\\Models\\dbQUANLYNHAHANG.edmx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001116|",
+              "WhenOpened": "2024-11-04T07:15:22.829Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

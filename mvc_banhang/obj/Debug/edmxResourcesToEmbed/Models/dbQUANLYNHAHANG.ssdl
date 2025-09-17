@@ -1,0 +1,43 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Schema Namespace="dbQUANLYNHAHANGModel.Store" Provider="System.Data.SqlClient" ProviderManifestToken="2012" Alias="Self" xmlns:store="http://schemas.microsoft.com/ado/2007/12/edm/EntityStoreSchemaGenerator" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm/ssdl">
+  <EntityType Name="tbDANHMUC">
+    <Key>
+      <PropertyRef Name="IDDANHMUC" />
+    </Key>
+    <Property Name="IDDANHMUC" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="TENDANHMUC" Type="nvarchar" MaxLength="200" />
+  </EntityType>
+  <EntityType Name="tbMENU">
+    <Key>
+      <PropertyRef Name="IDMON" />
+    </Key>
+    <Property Name="IDMON" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="TENMON" Type="nvarchar" MaxLength="200" />
+    <Property Name="DONVITINH" Type="nvarchar" MaxLength="10" />
+    <Property Name="DONGIA" Type="numeric" Precision="18" Scale="0" />
+    <Property Name="SOLUONG" Type="numeric" Precision="18" Scale="0" />
+    <Property Name="MOTA" Type="nvarchar(max)" />
+    <Property Name="HINHANH" Type="nvarchar" MaxLength="200" />
+    <Property Name="IDDANHMUC" Type="int" />
+  </EntityType>
+  <Association Name="FK__tbMENU__IDDANHMU__398D8EEE">
+    <End Role="tbDANHMUC" Type="Self.tbDANHMUC" Multiplicity="0..1" />
+    <End Role="tbMENU" Type="Self.tbMENU" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="tbDANHMUC">
+        <PropertyRef Name="IDDANHMUC" />
+      </Principal>
+      <Dependent Role="tbMENU">
+        <PropertyRef Name="IDDANHMUC" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <EntityContainer Name="dbQUANLYNHAHANGModelStoreContainer">
+    <EntitySet Name="tbDANHMUC" EntityType="Self.tbDANHMUC" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="tbMENU" EntityType="Self.tbMENU" Schema="dbo" store:Type="Tables" />
+    <AssociationSet Name="FK__tbMENU__IDDANHMU__398D8EEE" Association="Self.FK__tbMENU__IDDANHMU__398D8EEE">
+      <End Role="tbDANHMUC" EntitySet="tbDANHMUC" />
+      <End Role="tbMENU" EntitySet="tbMENU" />
+    </AssociationSet>
+  </EntityContainer>
+</Schema>

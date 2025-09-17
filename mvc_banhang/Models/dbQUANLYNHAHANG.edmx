@@ -1,0 +1,146 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+  <!-- EF Runtime content -->
+  <edmx:Runtime>
+    <!-- SSDL content -->
+    <edmx:StorageModels>
+      <Schema Namespace="dbQUANLYNHAHANGModel.Store" Provider="System.Data.SqlClient" ProviderManifestToken="2012" Alias="Self" xmlns:store="http://schemas.microsoft.com/ado/2007/12/edm/EntityStoreSchemaGenerator" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm/ssdl">
+        <EntityType Name="tbDANHMUC">
+          <Key>
+            <PropertyRef Name="IDDANHMUC" />
+          </Key>
+          <Property Name="IDDANHMUC" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+          <Property Name="TENDANHMUC" Type="nvarchar" MaxLength="200" />
+        </EntityType>
+        <EntityType Name="tbMENU">
+          <Key>
+            <PropertyRef Name="IDMON" />
+          </Key>
+          <Property Name="IDMON" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+          <Property Name="TENMON" Type="nvarchar" MaxLength="200" />
+          <Property Name="DONVITINH" Type="nvarchar" MaxLength="10" />
+          <Property Name="DONGIA" Type="numeric" Precision="18" Scale="0" />
+          <Property Name="SOLUONG" Type="numeric" Precision="18" Scale="0" />
+          <Property Name="MOTA" Type="nvarchar(max)" />
+          <Property Name="HINHANH" Type="nvarchar" MaxLength="200" />
+          <Property Name="IDDANHMUC" Type="int" />
+        </EntityType>
+        <Association Name="FK__tbMENU__IDDANHMU__398D8EEE">
+          <End Role="tbDANHMUC" Type="Self.tbDANHMUC" Multiplicity="0..1" />
+          <End Role="tbMENU" Type="Self.tbMENU" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="tbDANHMUC">
+              <PropertyRef Name="IDDANHMUC" />
+            </Principal>
+            <Dependent Role="tbMENU">
+              <PropertyRef Name="IDDANHMUC" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <EntityContainer Name="dbQUANLYNHAHANGModelStoreContainer">
+          <EntitySet Name="tbDANHMUC" EntityType="Self.tbDANHMUC" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="tbMENU" EntityType="Self.tbMENU" Schema="dbo" store:Type="Tables" />
+          <AssociationSet Name="FK__tbMENU__IDDANHMU__398D8EEE" Association="Self.FK__tbMENU__IDDANHMU__398D8EEE">
+            <End Role="tbDANHMUC" EntitySet="tbDANHMUC" />
+            <End Role="tbMENU" EntitySet="tbMENU" />
+          </AssociationSet>
+        </EntityContainer>
+      </Schema>
+    </edmx:StorageModels>
+    <!-- CSDL content -->
+    <edmx:ConceptualModels>
+      <Schema Namespace="dbQUANLYNHAHANGModel" Alias="Self" annotation:UseStrongSpatialTypes="false" xmlns:annotation="http://schemas.microsoft.com/ado/2009/02/edm/annotation" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm">
+        <EntityType Name="tbDANHMUC">
+          <Key>
+            <PropertyRef Name="IDDANHMUC" />
+          </Key>
+          <Property Name="IDDANHMUC" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="TENDANHMUC" Type="String" MaxLength="200" FixedLength="false" Unicode="true" />
+          <NavigationProperty Name="tbMENUs" Relationship="Self.FK__tbMENU__IDDANHMU__398D8EEE" FromRole="tbDANHMUC" ToRole="tbMENU" />
+        </EntityType>
+        <EntityType Name="tbMENU">
+          <Key>
+            <PropertyRef Name="IDMON" />
+          </Key>
+          <Property Name="IDMON" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="TENMON" Type="String" MaxLength="200" FixedLength="false" Unicode="true" />
+          <Property Name="DONVITINH" Type="String" MaxLength="10" FixedLength="false" Unicode="true" />
+          <Property Name="DONGIA" Type="Decimal" Precision="18" Scale="0" />
+          <Property Name="SOLUONG" Type="Decimal" Precision="18" Scale="0" />
+          <Property Name="MOTA" Type="String" MaxLength="Max" FixedLength="false" Unicode="true" />
+          <Property Name="HINHANH" Type="String" MaxLength="200" FixedLength="false" Unicode="true" />
+          <Property Name="IDDANHMUC" Type="Int32" />
+          <NavigationProperty Name="tbDANHMUC" Relationship="Self.FK__tbMENU__IDDANHMU__398D8EEE" FromRole="tbMENU" ToRole="tbDANHMUC" />
+        </EntityType>
+        <Association Name="FK__tbMENU__IDDANHMU__398D8EEE">
+          <End Role="tbDANHMUC" Type="Self.tbDANHMUC" Multiplicity="0..1" />
+          <End Role="tbMENU" Type="Self.tbMENU" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="tbDANHMUC">
+              <PropertyRef Name="IDDANHMUC" />
+            </Principal>
+            <Dependent Role="tbMENU">
+              <PropertyRef Name="IDDANHMUC" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <EntityContainer Name="dbQUANLYNHAHANGEntities1" annotation:LazyLoadingEnabled="true">
+          <EntitySet Name="tbDANHMUCs" EntityType="Self.tbDANHMUC" />
+          <EntitySet Name="tbMENUs" EntityType="Self.tbMENU" />
+          <AssociationSet Name="FK__tbMENU__IDDANHMU__398D8EEE" Association="Self.FK__tbMENU__IDDANHMU__398D8EEE">
+            <End Role="tbDANHMUC" EntitySet="tbDANHMUCs" />
+            <End Role="tbMENU" EntitySet="tbMENUs" />
+          </AssociationSet>
+        </EntityContainer>
+      </Schema>
+    </edmx:ConceptualModels>
+    <!-- C-S mapping content -->
+    <edmx:Mappings>
+      <Mapping Space="C-S" xmlns="http://schemas.microsoft.com/ado/2009/11/mapping/cs">
+        <EntityContainerMapping StorageEntityContainer="dbQUANLYNHAHANGModelStoreContainer" CdmEntityContainer="dbQUANLYNHAHANGEntities1">
+          <EntitySetMapping Name="tbDANHMUCs">
+            <EntityTypeMapping TypeName="dbQUANLYNHAHANGModel.tbDANHMUC">
+              <MappingFragment StoreEntitySet="tbDANHMUC">
+                <ScalarProperty Name="IDDANHMUC" ColumnName="IDDANHMUC" />
+                <ScalarProperty Name="TENDANHMUC" ColumnName="TENDANHMUC" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="tbMENUs">
+            <EntityTypeMapping TypeName="dbQUANLYNHAHANGModel.tbMENU">
+              <MappingFragment StoreEntitySet="tbMENU">
+                <ScalarProperty Name="IDMON" ColumnName="IDMON" />
+                <ScalarProperty Name="TENMON" ColumnName="TENMON" />
+                <ScalarProperty Name="DONVITINH" ColumnName="DONVITINH" />
+                <ScalarProperty Name="DONGIA" ColumnName="DONGIA" />
+                <ScalarProperty Name="SOLUONG" ColumnName="SOLUONG" />
+                <ScalarProperty Name="MOTA" ColumnName="MOTA" />
+                <ScalarProperty Name="HINHANH" ColumnName="HINHANH" />
+                <ScalarProperty Name="IDDANHMUC" ColumnName="IDDANHMUC" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+        </EntityContainerMapping>
+      </Mapping>
+    </edmx:Mappings>
+  </edmx:Runtime>
+  <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <Connection>
+      <DesignerInfoPropertySet>
+        <DesignerProperty Name="MetadataArtifactProcessing" Value="EmbedInOutputAssembly" />
+      </DesignerInfoPropertySet>
+    </Connection>
+    <Options>
+      <DesignerInfoPropertySet>
+        <DesignerProperty Name="ValidateOnBuild" Value="true" />
+        <DesignerProperty Name="EnablePluralization" Value="true" />
+        <DesignerProperty Name="IncludeForeignKeysInModel" Value="true" />
+        <DesignerProperty Name="UseLegacyProvider" Value="false" />
+        <DesignerProperty Name="CodeGenerationStrategy" Value="None" />
+      </DesignerInfoPropertySet>
+    </Options>
+    <!-- Diagram content (shape and connector positions) -->
+    <Diagrams></Diagrams>
+  </Designer>
+</edmx:Edmx>

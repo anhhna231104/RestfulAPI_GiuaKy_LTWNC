@@ -1,0 +1,27 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Mapping Space="C-S" xmlns="http://schemas.microsoft.com/ado/2009/11/mapping/cs">
+  <EntityContainerMapping StorageEntityContainer="dbQUANLYNHAHANGModelStoreContainer" CdmEntityContainer="dbQUANLYNHAHANGEntities1">
+    <EntitySetMapping Name="tbDANHMUCs">
+      <EntityTypeMapping TypeName="dbQUANLYNHAHANGModel.tbDANHMUC">
+        <MappingFragment StoreEntitySet="tbDANHMUC">
+          <ScalarProperty Name="IDDANHMUC" ColumnName="IDDANHMUC" />
+          <ScalarProperty Name="TENDANHMUC" ColumnName="TENDANHMUC" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="tbMENUs">
+      <EntityTypeMapping TypeName="dbQUANLYNHAHANGModel.tbMENU">
+        <MappingFragment StoreEntitySet="tbMENU">
+          <ScalarProperty Name="IDMON" ColumnName="IDMON" />
+          <ScalarProperty Name="TENMON" ColumnName="TENMON" />
+          <ScalarProperty Name="DONVITINH" ColumnName="DONVITINH" />
+          <ScalarProperty Name="DONGIA" ColumnName="DONGIA" />
+          <ScalarProperty Name="SOLUONG" ColumnName="SOLUONG" />
+          <ScalarProperty Name="MOTA" ColumnName="MOTA" />
+          <ScalarProperty Name="HINHANH" ColumnName="HINHANH" />
+          <ScalarProperty Name="IDDANHMUC" ColumnName="IDDANHMUC" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+  </EntityContainerMapping>
+</Mapping>
